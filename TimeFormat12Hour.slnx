@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TimeFormat12Hour/TimeFormat12Hour.csproj" />
+  </Folder>
+</Solution>
